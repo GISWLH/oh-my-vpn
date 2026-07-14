@@ -1,0 +1,14 @@
+[Unit]
+Description=oh-my-vpn merged Clash/subscription server (HK+CA)
+After=network-online.target x-ui.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /usr/local/bin/omv-merged-sub.py
+Restart=always
+RestartSec=3
+User=root
+
+[Install]
+WantedBy=multi-user.target
