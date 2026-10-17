@@ -1,3 +1,7 @@
+<!-- readme-visual-refresh:banner -->
+![oh-my-vpn — hand-drawn project banner](assets/readme/banner.svg)
+<!-- /readme-visual-refresh:banner -->
+
 <div align="center">
 
 <img src="docs/images/header.png" alt="oh-my-vpn header" width="720">
@@ -343,3 +347,7 @@ For users, the whole thing is just **one** link:
 `http://<server-A>:2098/clash`
 
 </div>
+
+<!-- readme-visual-refresh:artwork-source -->
+[Editable banner artwork · Excalidraw](assets/readme/banner.excalidraw)
+<!-- /readme-visual-refresh:artwork-source -->
