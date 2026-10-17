@@ -351,3 +351,14 @@ For users, the whole thing is just **one** link:
 <!-- readme-visual-refresh:artwork-source -->
 [Editable banner artwork · Excalidraw](assets/readme/banner.excalidraw)
 <!-- /readme-visual-refresh:artwork-source -->
+
+
+<!-- readme-visual-refresh:execution -->
+## Demonstration captured on EHPC · 17 October 2026
+
+![Original subscription-merge function executed on two explicit synthetic configuration blocks using reserved example addresses. No proxy connection, provider request or subscription update was made.](assets/readme/execution-result.png)
+
+Original subscription-merge function executed on two explicit synthetic configuration blocks using reserved example addresses. No proxy connection, provider request or subscription update was made.
+
+[Execution record and checksums](assets/readme/execution-record.json).
+<!-- /readme-visual-refresh:execution -->
